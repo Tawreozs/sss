@@ -13,18 +13,6 @@
       "updatedAt": 1796023460048
     },
     {
-      "model": "Poco x3",
-      "reason": "не вкл",
-      "date": "26.11.2026, 14:00:17",
-      "contact": "89228360155",
-      "contact2": "",
-      "name": "",
-      "comment": "без ремонта",
-      "id": "item-1795683639292-163",
-      "status": "active",
-      "updatedAt": 1796024011514
-    },
-    {
       "model": "Note 60",
       "reason": "Дисплей ориг + стекло",
       "date": "24.11.2026, 18:23:22",
@@ -152,6 +140,19 @@
       "status": "archived",
       "updatedAt": 1795691015055,
       "archivedDate": "26.11.2026, 16:03:35"
+    },
+    {
+      "model": "Poco x3",
+      "reason": "не вкл",
+      "date": "26.11.2026, 14:00:17",
+      "contact": "89228360155",
+      "contact2": "",
+      "name": "",
+      "comment": "без ремонта",
+      "id": "item-1795683639292-163",
+      "status": "archived",
+      "updatedAt": 1796024012285,
+      "archivedDate": "30.11.2026, 12:33:32"
     },
     {
       "model": "Redmi Note 8T",
@@ -4699,5 +4700,5 @@
     "item-1793184689434-374"
   ],
   "partsUpdatedAt": 1795773211204,
-  "updatedAt": 1796024012976
+  "updatedAt": 1796024019747
 }
