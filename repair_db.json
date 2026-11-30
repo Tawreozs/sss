@@ -197,8 +197,9 @@
       "price": 4000,
       "id": "item-1795521995740-63",
       "status": "archived",
-      "updatedAt": 1796030301515,
-      "archivedDate": "30.11.2026, 14:18:21"
+      "updatedAt": 1796030435581,
+      "archivedDate": "30.11.2026, 14:18:21",
+      "partsCost": 650
     },
     {
       "model": "помог",
@@ -4701,5 +4702,5 @@
     "item-1793184689434-374"
   ],
   "partsUpdatedAt": 1796027409380,
-  "updatedAt": 1796030434023
+  "updatedAt": 1796030437071
 }
