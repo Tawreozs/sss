@@ -19,10 +19,10 @@
       "contact": "89228360155",
       "contact2": "",
       "name": "",
-      "comment": "",
+      "comment": "без ремонта",
       "id": "item-1795683639292-163",
       "status": "active",
-      "updatedAt": 1795683639292
+      "updatedAt": 1796024011514
     },
     {
       "model": "Note 60",
@@ -4699,5 +4699,5 @@
     "item-1793184689434-374"
   ],
   "partsUpdatedAt": 1795773211204,
-  "updatedAt": 1796024007000
+  "updatedAt": 1796024012976
 }
