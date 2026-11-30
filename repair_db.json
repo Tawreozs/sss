@@ -26,19 +26,6 @@
       "updatedAt": 1795526636826
     },
     {
-      "model": "Note 60X",
-      "reason": "Дисплей ориг + реклама",
-      "date": "24.11.2026, 17:06:06",
-      "contact": "8058485738",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 4000,
-      "id": "item-1795521995740-63",
-      "status": "active",
-      "updatedAt": 1795521995740
-    },
-    {
       "model": "nova Y72",
       "reason": "дисплей в рамке",
       "date": "23.11.2026, 15:01:21",
@@ -198,6 +185,20 @@
       "status": "archived",
       "updatedAt": 1795609970443,
       "archivedDate": "25.11.2026, 17:32:50"
+    },
+    {
+      "model": "Note 60X",
+      "reason": "Дисплей ориг + реклама",
+      "date": "24.11.2026, 17:06:06",
+      "contact": "8058485738",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 4000,
+      "id": "item-1795521995740-63",
+      "status": "archived",
+      "updatedAt": 1796030301515,
+      "archivedDate": "30.11.2026, 14:18:21"
     },
     {
       "model": "помог",
@@ -4700,5 +4701,5 @@
     "item-1793184689434-374"
   ],
   "partsUpdatedAt": 1796027409380,
-  "updatedAt": 1796030298953
+  "updatedAt": 1796030302860
 }
