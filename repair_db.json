@@ -66,18 +66,6 @@
       "updatedAt": 1796047154168
     },
     {
-      "model": "Realme",
-      "reason": "",
-      "date": "30.11.2026, 12:24:02",
-      "contact": "89228126246",
-      "contact2": "",
-      "name": "",
-      "comment": "без ремонта",
-      "id": "item-1796023460048-117",
-      "status": "active",
-      "updatedAt": 1796127882198
-    },
-    {
       "model": "Note 60",
       "reason": "Дисплей ориг + стекло",
       "date": "24.11.2026, 18:23:22",
@@ -177,6 +165,19 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Realme",
+      "reason": "",
+      "date": "30.11.2026, 12:24:02",
+      "contact": "89228126246",
+      "contact2": "",
+      "name": "",
+      "comment": "без ремонта",
+      "id": "item-1796023460048-117",
+      "status": "archived",
+      "updatedAt": 1796127883869,
+      "archivedDate": "01.12.2026, 17:24:43"
     },
     {
       "model": "Tekno + самсунг",
@@ -4768,5 +4769,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796038813843,
-  "updatedAt": 1796127883830
+  "updatedAt": 1796127933400
 }
