@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "Системник",
+      "reason": "винда",
+      "date": "01.12.2026, 17:24:17",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2000,
+      "partsCost": 0,
+      "id": "item-1796127867437-765",
+      "status": "active",
+      "updatedAt": 1796127867437
+    },
+    {
       "model": "Realme",
       "reason": "",
       "date": "01.12.2026, 16:30:51",
@@ -4754,5 +4768,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796038813843,
-  "updatedAt": 1796127858762
+  "updatedAt": 1796127869040
 }
