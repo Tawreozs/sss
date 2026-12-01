@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "model": "Realme",
+      "reason": "",
+      "date": "01.12.2026, 16:30:51",
+      "contact": "89878925725",
+      "contact2": "",
+      "name": "Павел",
+      "comment": "",
+      "id": "item-1796124667915-228",
+      "status": "active",
+      "updatedAt": 1796124667916
+    },
+    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -4742,5 +4754,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796038813843,
-  "updatedAt": 1796124638077
+  "updatedAt": 1796124670229
 }
