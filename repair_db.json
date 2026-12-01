@@ -21,10 +21,10 @@
       "contact": "89878925725",
       "contact2": "",
       "name": "Павел",
-      "comment": "",
+      "comment": "в голубом чехле с 1 камерой",
       "id": "item-1796124667915-228",
       "status": "active",
-      "updatedAt": 1796124667916
+      "updatedAt": 1796127954346
     },
     {
       "model": "A12",
@@ -4769,5 +4769,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796038813843,
-  "updatedAt": 1796127933400
+  "updatedAt": 1796127955963
 }
