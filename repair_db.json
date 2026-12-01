@@ -25,7 +25,7 @@
       "updatedAt": 1796119355524
     },
     {
-      "model": "Vivo",
+      "model": "Vivo V2247",
       "reason": "модуль в рамке + стекло",
       "date": "01.12.2026, 13:48:41",
       "contact": "89228288928",
@@ -35,7 +35,7 @@
       "price": 3800,
       "id": "item-1796114951821-641",
       "status": "active",
-      "updatedAt": 1796114951821
+      "updatedAt": 1796129604486
     },
     {
       "model": "Spark go 2024",
@@ -4770,5 +4770,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796129599606
+  "updatedAt": 1796129606050
 }
