@@ -10,7 +10,9 @@
       "comment": "в голубом чехле с 1 камерой",
       "id": "item-1796124667915-228",
       "status": "active",
-      "updatedAt": 1796127954346
+      "updatedAt": 1796206687110,
+      "price": 2000,
+      "partsCost": 550
     },
     {
       "model": "A12",
@@ -4773,5 +4775,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796206681634
+  "updatedAt": 1796206688693
 }
