@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Realme",
-      "reason": "",
-      "date": "01.12.2026, 16:30:51",
-      "contact": "89878925725",
-      "contact2": "",
-      "name": "Павел",
-      "comment": "в голубом чехле с 1 камерой",
-      "id": "item-1796124667915-228",
-      "status": "active",
-      "updatedAt": 1796206687110,
-      "price": 2000,
-      "partsCost": 550
-    },
-    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -171,6 +157,21 @@
       "status": "archived",
       "updatedAt": 1796129482037,
       "archivedDate": "01.12.2026, 17:51:22"
+    },
+    {
+      "model": "Realme",
+      "reason": "",
+      "date": "01.12.2026, 16:30:51",
+      "contact": "89878925725",
+      "contact2": "",
+      "name": "Павел",
+      "comment": "в голубом чехле с 1 камерой",
+      "id": "item-1796124667915-228",
+      "status": "archived",
+      "updatedAt": 1796206796128,
+      "price": 2000,
+      "partsCost": 550,
+      "archivedDate": "02.12.2026, 15:19:56"
     },
     {
       "model": "Realme",
@@ -4775,5 +4776,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796206792377
+  "updatedAt": 1796206797749
 }
