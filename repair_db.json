@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "Vivo",
+      "reason": "акб клиента",
+      "date": "02.12.2026, 15:45:24",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1500,
+      "partsCost": 0,
+      "id": "item-1796208334244-658",
+      "status": "active",
+      "updatedAt": 1796208334244
+    },
+    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -4776,5 +4790,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796208324780
+  "updatedAt": 1796208335917
 }
