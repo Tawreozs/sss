@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Vivo",
-      "reason": "акб клиента",
-      "date": "02.12.2026, 15:45:24",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 1500,
-      "partsCost": 0,
-      "id": "item-1796208334244-658",
-      "status": "active",
-      "updatedAt": 1796208334244
-    },
-    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -156,6 +142,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Vivo",
+      "reason": "акб клиента",
+      "date": "02.12.2026, 15:45:24",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1500,
+      "partsCost": 0,
+      "id": "item-1796208334244-658",
+      "status": "archived",
+      "updatedAt": 1796210161252,
+      "archivedDate": "02.12.2026, 16:16:01"
     },
     {
       "model": "Системник",
@@ -4790,5 +4791,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796210159867
+  "updatedAt": 1796210164167
 }
