@@ -37,7 +37,8 @@
       "price": 3800,
       "id": "item-1796114951821-641",
       "status": "active",
-      "updatedAt": 1796129604486
+      "updatedAt": 1796201654494,
+      "partsCost": 880
     },
     {
       "model": "Spark go 2024",
@@ -4772,5 +4773,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796201613423
+  "updatedAt": 1796201656588
 }
