@@ -15,20 +15,6 @@
       "partsCost": 890
     },
     {
-      "model": "Vivo V2247",
-      "reason": "модуль в рамке + стекло",
-      "date": "01.12.2026, 13:48:41",
-      "contact": "89228288928",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 3800,
-      "id": "item-1796114951821-641",
-      "status": "active",
-      "updatedAt": 1796201654494,
-      "partsCost": 880
-    },
-    {
       "model": "Spark go 2024",
       "reason": "Дисплей в рамке",
       "date": "30.11.2026, 18:58:32",
@@ -187,6 +173,21 @@
       "price": 2000,
       "partsCost": 550,
       "archivedDate": "02.12.2026, 15:19:56"
+    },
+    {
+      "model": "Vivo V2247",
+      "reason": "модуль в рамке + стекло",
+      "date": "01.12.2026, 13:48:41",
+      "contact": "89228288928",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 3800,
+      "id": "item-1796114951821-641",
+      "status": "archived",
+      "updatedAt": 1796215749239,
+      "partsCost": 880,
+      "archivedDate": "02.12.2026, 17:49:09"
     },
     {
       "model": "Realme",
@@ -4791,5 +4792,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796215747123
+  "updatedAt": 1796215751061
 }
