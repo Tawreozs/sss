@@ -22,7 +22,9 @@
       "comment": "",
       "id": "item-1796119355524-504",
       "status": "active",
-      "updatedAt": 1796119355524
+      "updatedAt": 1796197899815,
+      "price": 3500,
+      "partsCost": 890
     },
     {
       "model": "Vivo V2247",
@@ -4770,5 +4772,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796197890447
+  "updatedAt": 1796197901443
 }
