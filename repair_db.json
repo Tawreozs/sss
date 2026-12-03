@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "установил рустор",
-      "reason": "",
-      "date": "03.12.2026, 17:34:25",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 300,
-      "partsCost": 0,
-      "id": "item-1796301273662-122",
-      "status": "active",
-      "updatedAt": 1796301273662
-    },
-    {
       "model": "Honor 8x",
       "reason": "дисплей",
       "date": "03.12.2026, 12:53:58",
@@ -155,6 +141,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "установил рустор",
+      "reason": "",
+      "date": "03.12.2026, 17:34:25",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 300,
+      "partsCost": 0,
+      "id": "item-1796301273662-122",
+      "status": "archived",
+      "updatedAt": 1796301275067,
+      "archivedDate": "03.12.2026, 17:34:35"
     },
     {
       "model": "Spark 8c",
@@ -4834,5 +4835,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796301275145
+  "updatedAt": 1796301323918
 }
