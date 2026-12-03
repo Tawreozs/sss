@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Honor 8x",
-      "reason": "дисплей",
-      "date": "03.12.2026, 12:53:58",
-      "contact": "89228078468",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 2700,
-      "id": "item-1796284459018-747",
-      "status": "active",
-      "updatedAt": 1796301860667,
-      "partsCost": 650
-    },
-    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -172,6 +158,21 @@
       "status": "archived",
       "updatedAt": 1796301262179,
       "archivedDate": "03.12.2026, 17:34:22"
+    },
+    {
+      "model": "Honor 8x",
+      "reason": "дисплей",
+      "date": "03.12.2026, 12:53:58",
+      "contact": "89228078468",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2700,
+      "id": "item-1796284459018-747",
+      "status": "archived",
+      "updatedAt": 1796303829261,
+      "partsCost": 650,
+      "archivedDate": "03.12.2026, 18:17:09"
     },
     {
       "model": "Vivo",
@@ -4836,5 +4837,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796301345637,
-  "updatedAt": 1796303826863
+  "updatedAt": 1796303830765
 }
