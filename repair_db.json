@@ -1,18 +1,18 @@
 {
   "items": [
     {
-      "model": "Spark 8c",
-      "reason": "разъём",
-      "date": "03.12.2026, 17:34:06",
+      "model": "установил рустор",
+      "reason": "",
+      "date": "03.12.2026, 17:34:25",
       "contact": "",
       "contact2": "",
       "name": "",
       "comment": "",
-      "price": 1000,
+      "price": 300,
       "partsCost": 0,
-      "id": "item-1796301260739-172",
+      "id": "item-1796301273662-122",
       "status": "active",
-      "updatedAt": 1796301260739
+      "updatedAt": 1796301273662
     },
     {
       "model": "Honor 8x",
@@ -155,6 +155,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Spark 8c",
+      "reason": "разъём",
+      "date": "03.12.2026, 17:34:06",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1000,
+      "partsCost": 0,
+      "id": "item-1796301260739-172",
+      "status": "archived",
+      "updatedAt": 1796301262179,
+      "archivedDate": "03.12.2026, 17:34:22"
     },
     {
       "model": "Vivo",
@@ -4819,5 +4834,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796301262251
+  "updatedAt": 1796301275145
 }
