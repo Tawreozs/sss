@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "model": "Honor 8x",
+      "reason": "дисплей",
+      "date": "03.12.2026, 12:53:58",
+      "contact": "89228078468",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2700,
+      "id": "item-1796284459018-747",
+      "status": "active",
+      "updatedAt": 1796284459018
+    },
+    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -4792,5 +4805,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796284433726
+  "updatedAt": 1796284462626
 }
