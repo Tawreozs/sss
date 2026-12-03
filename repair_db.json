@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "Spark 8c",
+      "reason": "разъём",
+      "date": "03.12.2026, 17:34:06",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1000,
+      "partsCost": 0,
+      "id": "item-1796301260739-172",
+      "status": "active",
+      "updatedAt": 1796301260739
+    },
+    {
       "model": "Honor 8x",
       "reason": "дисплей",
       "date": "03.12.2026, 12:53:58",
@@ -4805,5 +4819,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796129032378,
-  "updatedAt": 1796301244401
+  "updatedAt": 1796301262251
 }
