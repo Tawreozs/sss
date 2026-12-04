@@ -15,20 +15,6 @@
       "partsCost": 890
     },
     {
-      "model": "Spark go 2024",
-      "reason": "Дисплей в рамке",
-      "date": "30.11.2026, 18:58:32",
-      "contact": "89877765471",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 3500,
-      "partsCost": 880,
-      "id": "item-1796047138936-196",
-      "status": "active",
-      "updatedAt": 1796047154168
-    },
-    {
       "model": "Note 60",
       "reason": "Дисплей ориг + стекло",
       "date": "24.11.2026, 18:23:22",
@@ -40,20 +26,6 @@
       "id": "item-1795526636826-718",
       "status": "active",
       "updatedAt": 1795526636826
-    },
-    {
-      "model": "nova Y73",
-      "reason": "дисплей в рамке",
-      "date": "23.11.2026, 15:01:21",
-      "contact": "89877765471",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 3500,
-      "id": "item-1795428111853-791",
-      "status": "active",
-      "updatedAt": 1796377097774,
-      "partsCost": 1676
     },
     {
       "model": "S23 Ultra",
@@ -236,6 +208,21 @@
       "archivedDate": "02.12.2026, 17:49:09"
     },
     {
+      "model": "Spark go 2024",
+      "reason": "Дисплей в рамке",
+      "date": "30.11.2026, 18:58:32",
+      "contact": "89877765471",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 3500,
+      "partsCost": 880,
+      "id": "item-1796047138936-196",
+      "status": "archived",
+      "updatedAt": 1796377107362,
+      "archivedDate": "04.12.2026, 14:38:27"
+    },
+    {
       "model": "Realme",
       "reason": "",
       "date": "30.11.2026, 12:24:02",
@@ -349,6 +336,21 @@
       "status": "archived",
       "updatedAt": 1795429346803,
       "archivedDate": "23.11.2026, 15:22:26"
+    },
+    {
+      "model": "nova Y73",
+      "reason": "дисплей в рамке",
+      "date": "23.11.2026, 15:01:21",
+      "contact": "89877765471",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 3500,
+      "id": "item-1795428111853-791",
+      "status": "archived",
+      "updatedAt": 1796377099669,
+      "partsCost": 1676,
+      "archivedDate": "04.12.2026, 14:38:19"
     },
     {
       "model": "Katana GF66 11SC",
@@ -4838,5 +4840,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796377100020
+  "updatedAt": 1796377109094
 }
