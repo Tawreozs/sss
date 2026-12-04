@@ -52,7 +52,8 @@
       "price": 3500,
       "id": "item-1795428111853-791",
       "status": "active",
-      "updatedAt": 1796374482330
+      "updatedAt": 1796377097774,
+      "partsCost": 1676
     },
     {
       "model": "S23 Ultra",
@@ -4837,5 +4838,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796377094955
+  "updatedAt": 1796377100020
 }
