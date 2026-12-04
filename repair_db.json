@@ -42,7 +42,7 @@
       "updatedAt": 1795526636826
     },
     {
-      "model": "nova Y72",
+      "model": "nova Y73",
       "reason": "дисплей в рамке",
       "date": "23.11.2026, 15:01:21",
       "contact": "89877765471",
@@ -52,7 +52,7 @@
       "price": 3500,
       "id": "item-1795428111853-791",
       "status": "active",
-      "updatedAt": 1795428111853
+      "updatedAt": 1796374482330
     },
     {
       "model": "S23 Ultra",
@@ -4837,5 +4837,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796374470847
+  "updatedAt": 1796374483749
 }
