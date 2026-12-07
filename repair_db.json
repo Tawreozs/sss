@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "model": "Itel A70",
+      "reason": "модуль",
+      "date": "07.12.2026, 14:14:02",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2700,
+      "id": "item-1796634885227-164",
+      "status": "active",
+      "updatedAt": 1796634885227
+    },
+    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -4841,5 +4854,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796634842104
+  "updatedAt": 1796634887325
 }
