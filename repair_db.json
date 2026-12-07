@@ -38,7 +38,8 @@
       "price": 3800,
       "id": "item-1795526636826-718",
       "status": "active",
-      "updatedAt": 1795526636826
+      "updatedAt": 1796638595613,
+      "partsCost": 730
     },
     {
       "model": "A155",
@@ -4854,5 +4855,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796638581050
+  "updatedAt": 1796638597494
 }
