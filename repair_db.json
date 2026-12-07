@@ -28,20 +28,6 @@
       "partsCost": 890
     },
     {
-      "model": "Note 60",
-      "reason": "Дисплей ориг + стекло",
-      "date": "24.11.2026, 18:23:22",
-      "contact": "89128422670",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 3800,
-      "id": "item-1795526636826-718",
-      "status": "active",
-      "updatedAt": 1796638595613,
-      "partsCost": 730
-    },
-    {
       "model": "A155",
       "reason": "нет изо",
       "date": "30.10.2026, 13:36:26",
@@ -309,6 +295,21 @@
       "status": "archived",
       "updatedAt": 1795609970443,
       "archivedDate": "25.11.2026, 17:32:50"
+    },
+    {
+      "model": "Note 60",
+      "reason": "Дисплей ориг + стекло",
+      "date": "24.11.2026, 18:23:22",
+      "contact": "89128422670",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 3800,
+      "id": "item-1795526636826-718",
+      "status": "archived",
+      "updatedAt": 1796638637759,
+      "partsCost": 730,
+      "archivedDate": "07.12.2026, 15:17:17"
     },
     {
       "model": "Note 60X",
@@ -4855,5 +4856,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796638597494
+  "updatedAt": 1796638640058
 }
