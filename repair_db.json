@@ -1,18 +1,18 @@
 {
   "items": [
     {
-      "model": "iphone 11",
-      "reason": "крышка клиента",
-      "date": "08.12.2026, 15:21:03",
+      "model": "Realme c25y",
+      "reason": "",
+      "date": "08.12.2026, 15:21:20",
       "contact": "",
       "contact2": "",
-      "name": "",
+      "name": "Света Коллер",
       "comment": "",
-      "price": 950,
-      "partsCost": 0,
-      "id": "item-1796725276009-832",
+      "price": 2000,
+      "partsCost": 620,
+      "id": "item-1796725306601-850",
       "status": "active",
-      "updatedAt": 1796725276009
+      "updatedAt": 1796725306601
     },
     {
       "model": "Itel A70",
@@ -104,6 +104,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "iphone 11",
+      "reason": "крышка клиента",
+      "date": "08.12.2026, 15:21:03",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 950,
+      "partsCost": 0,
+      "id": "item-1796725276009-832",
+      "status": "archived",
+      "updatedAt": 1796725278730,
+      "archivedDate": "08.12.2026, 15:21:18"
     },
     {
       "model": "установил рустор",
@@ -4871,5 +4886,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796725278661
+  "updatedAt": 1796725308268
 }
