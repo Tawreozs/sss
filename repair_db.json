@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "iphone 11",
+      "reason": "крышка клиента",
+      "date": "08.12.2026, 15:21:03",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 950,
+      "partsCost": 0,
+      "id": "item-1796725276009-832",
+      "status": "active",
+      "updatedAt": 1796725276009
+    },
+    {
       "model": "Itel A70",
       "reason": "модуль",
       "date": "07.12.2026, 14:14:02",
@@ -4857,5 +4871,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796725261840
+  "updatedAt": 1796725278661
 }
