@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Realme c25y",
-      "reason": "",
-      "date": "08.12.2026, 15:21:20",
-      "contact": "",
-      "contact2": "",
-      "name": "Света Коллер",
-      "comment": "",
-      "price": 2000,
-      "partsCost": 620,
-      "id": "item-1796725306601-850",
-      "status": "active",
-      "updatedAt": 1796725306601
-    },
-    {
       "model": "Itel A70",
       "reason": "модуль",
       "date": "07.12.2026, 14:14:02",
@@ -104,6 +90,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Realme c25y",
+      "reason": "",
+      "date": "08.12.2026, 15:21:20",
+      "contact": "",
+      "contact2": "",
+      "name": "Света Коллер",
+      "comment": "",
+      "price": 2000,
+      "partsCost": 620,
+      "id": "item-1796725306601-850",
+      "status": "archived",
+      "updatedAt": 1796732132091,
+      "archivedDate": "08.12.2026, 17:15:32"
     },
     {
       "model": "iphone 11",
@@ -4886,5 +4887,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796728371352,
-  "updatedAt": 1796732129569
+  "updatedAt": 1796732134463
 }
