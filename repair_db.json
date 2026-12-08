@@ -9,10 +9,10 @@
       "name": "",
       "comment": "",
       "price": 2000,
-      "partsCost": 30,
+      "partsCost": 120,
       "id": "item-1796736703438-588",
       "status": "active",
-      "updatedAt": 1796736703438
+      "updatedAt": 1796737399887
     },
     {
       "model": "Itel A70",
@@ -4901,5 +4901,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796735962679,
-  "updatedAt": 1796737377361
+  "updatedAt": 1796737401734
 }
