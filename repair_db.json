@@ -11,7 +11,8 @@
       "price": 2700,
       "id": "item-1796634885227-164",
       "status": "active",
-      "updatedAt": 1796634885227
+      "updatedAt": 1796725258768,
+      "partsCost": 670
     },
     {
       "model": "A12",
@@ -4856,5 +4857,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796372060380,
-  "updatedAt": 1796725243055
+  "updatedAt": 1796725261840
 }
