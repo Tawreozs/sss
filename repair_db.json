@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Infinix",
-      "reason": "разъём",
-      "date": "08.12.2026, 18:30:20",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 2000,
-      "partsCost": 120,
-      "id": "item-1796736703438-588",
-      "status": "active",
-      "updatedAt": 1796737399887
-    },
-    {
       "model": "Itel A70",
       "reason": "модуль",
       "date": "07.12.2026, 14:14:02",
@@ -104,6 +90,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Infinix",
+      "reason": "разъём",
+      "date": "08.12.2026, 18:30:20",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2000,
+      "partsCost": 120,
+      "id": "item-1796736703438-588",
+      "status": "archived",
+      "updatedAt": 1796737401272,
+      "archivedDate": "08.12.2026, 18:43:21"
     },
     {
       "model": "Realme c25y",
@@ -4901,5 +4902,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796735962679,
-  "updatedAt": 1796737401734
+  "updatedAt": 1796814025636
 }
