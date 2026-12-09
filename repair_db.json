@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Itel A70",
-      "reason": "модуль",
-      "date": "07.12.2026, 14:14:02",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 2700,
-      "id": "item-1796634885227-164",
-      "status": "active",
-      "updatedAt": 1796725258768,
-      "partsCost": 670
-    },
-    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -135,6 +121,21 @@
       "status": "archived",
       "updatedAt": 1796725278730,
       "archivedDate": "08.12.2026, 15:21:18"
+    },
+    {
+      "model": "Itel A70",
+      "reason": "модуль",
+      "date": "07.12.2026, 14:14:02",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2700,
+      "id": "item-1796634885227-164",
+      "status": "archived",
+      "updatedAt": 1796814028130,
+      "partsCost": 670,
+      "archivedDate": "09.12.2026, 16:00:28"
     },
     {
       "model": "установил рустор",
@@ -4902,5 +4903,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796735962679,
-  "updatedAt": 1796814025636
+  "updatedAt": 1796814029792
 }
