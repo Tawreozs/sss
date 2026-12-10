@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "айфон",
-      "reason": "чистка",
-      "date": "10.12.2026, 18:10:36",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 600,
-      "partsCost": 0,
-      "id": "item-1796908243382-297",
-      "status": "active",
-      "updatedAt": 1796908243382
-    },
-    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -90,6 +76,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "айфон",
+      "reason": "чистка",
+      "date": "10.12.2026, 18:10:36",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 600,
+      "partsCost": 0,
+      "id": "item-1796908243382-297",
+      "status": "archived",
+      "updatedAt": 1796908245608,
+      "archivedDate": "10.12.2026, 18:10:45"
     },
     {
       "model": "Infinix",
@@ -4917,5 +4918,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796735962679,
-  "updatedAt": 1796908244925
+  "updatedAt": 1796908295389
 }
