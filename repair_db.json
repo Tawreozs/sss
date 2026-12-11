@@ -34,7 +34,9 @@
       "comment": "1801H",
       "id": "item-1796910733314-380",
       "status": "active",
-      "updatedAt": 1796989336468
+      "updatedAt": 1796994467195,
+      "price": 1000,
+      "partsCost": 0
     },
     {
       "model": "A12",
@@ -4969,5 +4971,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796978957546,
-  "updatedAt": 1796994460867
+  "updatedAt": 1796994468623
 }
