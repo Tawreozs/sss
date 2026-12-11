@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "чистка",
-      "reason": "",
-      "date": "11.12.2026, 13:10:02",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 500,
-      "partsCost": 0,
-      "id": "item-1796976608446-411",
-      "status": "active",
-      "updatedAt": 1796976608446
-    },
-    {
       "model": "A24",
       "reason": "вода",
       "date": "10.12.2026, 18:51:51",
@@ -102,6 +88,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "чистка",
+      "reason": "",
+      "date": "11.12.2026, 13:10:02",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 500,
+      "partsCost": 0,
+      "id": "item-1796976608446-411",
+      "status": "archived",
+      "updatedAt": 1796976610735,
+      "archivedDate": "11.12.2026, 13:10:10"
     },
     {
       "model": "айфон",
@@ -4944,5 +4945,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796735962679,
-  "updatedAt": 1796976609977
+  "updatedAt": 1796976659409
 }
