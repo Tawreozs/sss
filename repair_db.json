@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "чистка",
+      "reason": "",
+      "date": "11.12.2026, 13:10:02",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 500,
+      "partsCost": 0,
+      "id": "item-1796976608446-411",
+      "status": "active",
+      "updatedAt": 1796976608446
+    },
+    {
       "model": "A24",
       "reason": "вода",
       "date": "10.12.2026, 18:51:51",
@@ -4930,5 +4944,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796735962679,
-  "updatedAt": 1796976602615
+  "updatedAt": 1796976609977
 }
