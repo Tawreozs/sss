@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "model": "Spark 8c",
+      "reason": "разъём",
+      "date": "11.12.2026, 17:00:53",
+      "contact": "89619147355",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "id": "item-1796990481155-757",
+      "status": "active",
+      "updatedAt": 1796990481155
+    },
+    {
       "model": "камера",
       "reason": "",
       "date": "11.12.2026, 14:37:46",
@@ -4957,5 +4969,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796978957546,
-  "updatedAt": 1796990452920
+  "updatedAt": 1796990482676
 }
