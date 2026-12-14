@@ -22,7 +22,9 @@
       "comment": "",
       "id": "item-1796981879567-154",
       "status": "active",
-      "updatedAt": 1796981879567
+      "updatedAt": 1797235539240,
+      "price": 1000,
+      "partsCost": 170
     },
     {
       "model": "A24",
@@ -4971,5 +4973,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796978957546,
-  "updatedAt": 1797235532279
+  "updatedAt": 1797235540103
 }
