@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Чистка",
-      "reason": "",
-      "date": "14.12.2026, 13:34:44",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 500,
-      "partsCost": 0,
-      "id": "item-1797237290695-548",
-      "status": "active",
-      "updatedAt": 1797237290695
-    },
-    {
       "model": "Spark 8c",
       "reason": "разъём",
       "date": "11.12.2026, 17:00:53",
@@ -130,6 +116,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Чистка",
+      "reason": "",
+      "date": "14.12.2026, 13:34:44",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 500,
+      "partsCost": 0,
+      "id": "item-1797237290695-548",
+      "status": "archived",
+      "updatedAt": 1797237292123,
+      "archivedDate": "14.12.2026, 13:34:52"
     },
     {
       "model": "чистка",
@@ -4987,5 +4988,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796978957546,
-  "updatedAt": 1797237292219
+  "updatedAt": 1797237341295
 }
