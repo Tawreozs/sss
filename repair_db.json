@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "model": "ZTE",
+      "reason": "",
+      "date": "15.12.2026, 16:40:19",
+      "contact": "",
+      "contact2": "",
+      "name": "Юля",
+      "comment": "",
+      "price": 89128415278,
+      "id": "item-1797334834609-774",
+      "status": "active",
+      "updatedAt": 1797334846405
+    },
+    {
       "model": "Spark 8c",
       "reason": "разъём",
       "date": "11.12.2026, 17:00:53",
@@ -125,11 +138,11 @@
       "contact2": "",
       "name": "",
       "comment": "",
-      "price": 500,
+      "price": 700,
       "partsCost": 0,
       "id": "item-1797237290695-548",
       "status": "archived",
-      "updatedAt": 1797237292123,
+      "updatedAt": 1797240664407,
       "archivedDate": "14.12.2026, 13:34:52"
     },
     {
@@ -4988,5 +5001,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1796978957546,
-  "updatedAt": 1797240662322
+  "updatedAt": 1797334847065
 }
