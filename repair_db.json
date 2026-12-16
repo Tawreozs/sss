@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "настройка часов",
+      "reason": "",
+      "date": "16.12.2026, 16:12:35",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 300,
+      "partsCost": 0,
+      "id": "item-1797419564151-289",
+      "status": "active",
+      "updatedAt": 1797419564151
+    },
+    {
       "model": "ноут Acer",
       "reason": "синий экран",
       "date": "16.12.2026, 13:47:30",
@@ -5013,5 +5027,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1797409265811,
-  "updatedAt": 1797419555448
+  "updatedAt": 1797419565537
 }
