@@ -2,15 +2,17 @@
   "items": [
     {
       "model": "системник",
-      "reason": "",
+      "reason": "винда",
       "date": "17.12.2026, 16:19:19",
       "contact": "",
       "contact2": "",
       "name": "",
       "comment": "",
+      "price": 2500,
+      "partsCost": 0,
       "id": "item-1797506364925-836",
       "status": "active",
-      "updatedAt": 1797506375155
+      "updatedAt": 1797506385501
     },
     {
       "model": "Redmi a3 pro",
@@ -5081,5 +5083,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797506376552
+  "updatedAt": 1797506387006
 }
