@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "model": "Redmi a3 pro",
+      "reason": "не вкл",
+      "date": "17.12.2026, 16:10:17",
+      "contact": "89228295201",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "id": "item-1797505838739-529",
+      "status": "active",
+      "updatedAt": 1797505838739
+    },
+    {
       "model": "RMX3830",
       "reason": "",
       "date": "17.12.2026, 15:19:38",
@@ -5057,5 +5069,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797505815987
+  "updatedAt": 1797505840233
 }
