@@ -35,7 +35,9 @@
       "comment": "",
       "id": "item-1796990481155-757",
       "status": "active",
-      "updatedAt": 1796990481155
+      "updatedAt": 1797494778036,
+      "price": 500,
+      "partsCost": 0
     },
     {
       "model": "камера",
@@ -5028,5 +5030,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1797409265811,
-  "updatedAt": 1797494761080
+  "updatedAt": 1797494778841
 }
