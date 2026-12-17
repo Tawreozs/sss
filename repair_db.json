@@ -23,7 +23,8 @@
       "price": 3000,
       "id": "item-1797502806386-799",
       "status": "active",
-      "updatedAt": 1797502806386
+      "updatedAt": 1797506455374,
+      "partsCost": 760
     },
     {
       "model": "системник",
@@ -5084,5 +5085,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797506450113
+  "updatedAt": 1797506456954
 }
