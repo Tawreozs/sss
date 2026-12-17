@@ -26,20 +26,6 @@
       "updatedAt": 1797334846405
     },
     {
-      "model": "Spark 8c",
-      "reason": "разъём",
-      "date": "11.12.2026, 17:00:53",
-      "contact": "89619147355",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "id": "item-1796990481155-757",
-      "status": "active",
-      "updatedAt": 1797494778036,
-      "price": 500,
-      "partsCost": 0
-    },
-    {
       "model": "камера",
       "reason": "",
       "date": "11.12.2026, 14:37:46",
@@ -173,6 +159,21 @@
       "status": "archived",
       "updatedAt": 1797240664407,
       "archivedDate": "14.12.2026, 13:34:52"
+    },
+    {
+      "model": "Spark 8c",
+      "reason": "разъём",
+      "date": "11.12.2026, 17:00:53",
+      "contact": "89619147355",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "id": "item-1796990481155-757",
+      "status": "archived",
+      "updatedAt": 1797494780768,
+      "price": 500,
+      "partsCost": 0,
+      "archivedDate": "17.12.2026, 13:06:20"
     },
     {
       "model": "чистка",
@@ -5030,5 +5031,5 @@
     "item-1796035965363-701"
   ],
   "partsUpdatedAt": 1797409265811,
-  "updatedAt": 1797494778841
+  "updatedAt": 1797494781479
 }
