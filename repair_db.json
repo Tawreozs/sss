@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "Spark Go 1",
+      "reason": "модуль в рамке",
+      "date": "18.12.2026, 13:28:32",
+      "contact": "89226211850",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 3500,
+      "partsCost": 890,
+      "id": "item-1797582549526-188",
+      "status": "active",
+      "updatedAt": 1797582549526
+    },
+    {
       "model": "Redmi a3 pro",
       "reason": "не вкл",
       "date": "17.12.2026, 16:10:17",
@@ -5074,5 +5088,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797582512151
+  "updatedAt": 1797582551657
 }
