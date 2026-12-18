@@ -47,10 +47,12 @@
       "contact": "89033985682",
       "contact2": "",
       "name": "",
-      "comment": "",
+      "comment": "винда",
       "id": "item-1797410943094-5",
       "status": "active",
-      "updatedAt": 1797410943094
+      "updatedAt": 1797591045756,
+      "price": 2000,
+      "partsCost": 0
     },
     {
       "model": "ZTE",
@@ -5103,5 +5105,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797591036083
+  "updatedAt": 1797591047289
 }
