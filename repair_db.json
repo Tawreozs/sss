@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "текно",
-      "reason": "разъём",
-      "date": "18.12.2026, 15:14:27",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 2000,
-      "partsCost": 0,
-      "id": "item-1797588887592-510",
-      "status": "active",
-      "updatedAt": 1797588887592
-    },
-    {
       "model": "Spark Go 1",
       "reason": "модуль в рамке",
       "date": "18.12.2026, 13:28:32",
@@ -183,6 +169,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "текно",
+      "reason": "разъём",
+      "date": "18.12.2026, 15:14:27",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2000,
+      "partsCost": 0,
+      "id": "item-1797588887592-510",
+      "status": "archived",
+      "updatedAt": 1797588889427,
+      "archivedDate": "18.12.2026, 15:14:49"
     },
     {
       "model": "системник",
@@ -5102,5 +5103,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797588889592
+  "updatedAt": 1797588929109
 }
