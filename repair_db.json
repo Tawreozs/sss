@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "model": "Poco C61",
+      "reason": "не заряд",
+      "date": "18.12.2026, 13:03:35",
+      "contact": "89225357566",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2000,
+      "id": "item-1797581048958-724",
+      "status": "active",
+      "updatedAt": 1797581048958
+    },
+    {
       "model": "Redmi a3 pro",
       "reason": "не вкл",
       "date": "17.12.2026, 16:10:17",
@@ -5073,5 +5086,5 @@
     "item-1797500893609-753"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797581016211
+  "updatedAt": 1797581050677
 }
