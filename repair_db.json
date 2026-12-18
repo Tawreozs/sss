@@ -13,20 +13,6 @@
       "updatedAt": 1797505838739
     },
     {
-      "model": "RMX3830",
-      "reason": "дисплей + стекло",
-      "date": "17.12.2026, 15:19:38",
-      "contact": "89991059702",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 3000,
-      "id": "item-1797502806386-799",
-      "status": "active",
-      "updatedAt": 1797588941235,
-      "partsCost": 760
-    },
-    {
       "model": "ZTE",
       "reason": "",
       "date": "15.12.2026, 16:40:19",
@@ -174,6 +160,21 @@
       "status": "archived",
       "updatedAt": 1797506387009,
       "archivedDate": "17.12.2026, 16:19:47"
+    },
+    {
+      "model": "RMX3830",
+      "reason": "дисплей + стекло",
+      "date": "17.12.2026, 15:19:38",
+      "contact": "89991059702",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 3000,
+      "id": "item-1797502806386-799",
+      "status": "archived",
+      "updatedAt": 1797591574249,
+      "partsCost": 760,
+      "archivedDate": "18.12.2026, 15:59:34"
     },
     {
       "model": "настройка часов",
@@ -5108,5 +5109,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797591573284
+  "updatedAt": 1797591575716
 }
