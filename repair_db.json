@@ -41,20 +41,6 @@
       "partsCost": 760
     },
     {
-      "model": "ноут Acer",
-      "reason": "синий экран",
-      "date": "16.12.2026, 13:47:30",
-      "contact": "89033985682",
-      "contact2": "",
-      "name": "",
-      "comment": "винда",
-      "id": "item-1797410943094-5",
-      "status": "active",
-      "updatedAt": 1797591045756,
-      "price": 2000,
-      "partsCost": 0
-    },
-    {
       "model": "ZTE",
       "reason": "",
       "date": "15.12.2026, 16:40:19",
@@ -66,20 +52,6 @@
       "id": "item-1797334834609-774",
       "status": "active",
       "updatedAt": 1797334846405
-    },
-    {
-      "model": "камера",
-      "reason": "",
-      "date": "11.12.2026, 14:37:46",
-      "contact": "89226267477",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "id": "item-1796981879567-154",
-      "status": "active",
-      "updatedAt": 1797235539240,
-      "price": 1000,
-      "partsCost": 170
     },
     {
       "model": "A24",
@@ -218,6 +190,21 @@
       "archivedDate": "16.12.2026, 16:12:46"
     },
     {
+      "model": "ноут Acer",
+      "reason": "синий экран",
+      "date": "16.12.2026, 13:47:30",
+      "contact": "89033985682",
+      "contact2": "",
+      "name": "",
+      "comment": "винда",
+      "id": "item-1797410943094-5",
+      "status": "archived",
+      "updatedAt": 1797591046759,
+      "price": 2000,
+      "partsCost": 0,
+      "archivedDate": "18.12.2026, 15:50:46"
+    },
+    {
       "model": "Чистка",
       "reason": "",
       "date": "14.12.2026, 13:34:44",
@@ -246,6 +233,21 @@
       "price": 500,
       "partsCost": 0,
       "archivedDate": "17.12.2026, 13:06:20"
+    },
+    {
+      "model": "камера",
+      "reason": "",
+      "date": "11.12.2026, 14:37:46",
+      "contact": "89226267477",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "id": "item-1796981879567-154",
+      "status": "archived",
+      "updatedAt": 1797591058004,
+      "price": 1000,
+      "partsCost": 170,
+      "archivedDate": "18.12.2026, 15:50:58"
     },
     {
       "model": "чистка",
@@ -5105,5 +5107,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797591047289
+  "updatedAt": 1797591059608
 }
