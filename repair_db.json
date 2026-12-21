@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Samsung красный",
-      "reason": "разъём",
-      "date": "21.12.2026, 17:35:45",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 1200,
-      "partsCost": 20,
-      "id": "item-1797856560838-814",
-      "status": "active",
-      "updatedAt": 1797856560838
-    },
-    {
       "model": "Realme",
       "reason": "модуль в рамке",
       "date": "21.12.2026, 15:57:48",
@@ -154,6 +140,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Samsung красный",
+      "reason": "разъём",
+      "date": "21.12.2026, 17:35:45",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1200,
+      "partsCost": 20,
+      "id": "item-1797856560838-814",
+      "status": "archived",
+      "updatedAt": 1797856565179,
+      "archivedDate": "21.12.2026, 17:36:05"
     },
     {
       "model": "текно",
@@ -5163,5 +5164,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797856562858
+  "updatedAt": 1797856566957
 }
