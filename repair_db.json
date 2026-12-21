@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "model": "MSI Katana",
+      "reason": "по питанию",
+      "date": "21.12.2026, 14:29:11",
+      "contact": "89010976063",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "id": "item-1797845386405-483",
+      "status": "active",
+      "updatedAt": 1797845386405
+    },
+    {
       "model": "Redmi a3 pro",
       "reason": "не вкл",
       "date": "17.12.2026, 16:10:17",
@@ -5109,5 +5121,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797845345881
+  "updatedAt": 1797845388348
 }
