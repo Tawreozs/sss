@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "текно",
+      "reason": "разъём",
+      "date": "21.12.2026, 16:48:32",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2000,
+      "partsCost": 0,
+      "id": "item-1797853721938-489",
+      "status": "active",
+      "updatedAt": 1797853721938
+    },
+    {
       "model": "Realme",
       "reason": "модуль в рамке",
       "date": "21.12.2026, 15:57:48",
@@ -5134,5 +5148,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797853712159
+  "updatedAt": 1797853723756
 }
