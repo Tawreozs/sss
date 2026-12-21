@@ -1,7 +1,7 @@
 {
   "items": [
     {
-      "model": "Realme",
+      "model": "Realme С30",
       "reason": "модуль в рамке",
       "date": "21.12.2026, 15:57:48",
       "contact": "89058485738",
@@ -11,7 +11,7 @@
       "price": 3000,
       "id": "item-1797850694063-229",
       "status": "active",
-      "updatedAt": 1797850694063
+      "updatedAt": 1797856764079
     },
     {
       "model": "MSI Katana",
@@ -5164,5 +5164,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797856760530
+  "updatedAt": 1797856766033
 }
