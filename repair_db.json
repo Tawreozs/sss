@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "model": "Realme",
+      "reason": "модуль в рамке",
+      "date": "21.12.2026, 15:57:48",
+      "contact": "89058485738",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 3000,
+      "id": "item-1797850694063-229",
+      "status": "active",
+      "updatedAt": 1797850694063
+    },
+    {
       "model": "MSI Katana",
       "reason": "по питанию",
       "date": "21.12.2026, 14:29:11",
@@ -5121,5 +5134,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797850669423
+  "updatedAt": 1797850695768
 }
