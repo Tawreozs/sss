@@ -11,7 +11,8 @@
       "price": 3000,
       "id": "item-1797850694063-229",
       "status": "active",
-      "updatedAt": 1797856764079
+      "updatedAt": 1797935424026,
+      "partsCost": 1160
     },
     {
       "model": "MSI Katana",
@@ -5164,5 +5165,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797503705875,
-  "updatedAt": 1797935417825
+  "updatedAt": 1797935425565
 }
