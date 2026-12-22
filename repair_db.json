@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "билайн + пульт",
-      "reason": "",
-      "date": "22.12.2026, 15:46:24",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 400,
-      "partsCost": 0,
-      "id": "item-1797936396079-382",
-      "status": "active",
-      "updatedAt": 1797936401317
-    },
-    {
       "model": "Realme С30",
       "reason": "модуль в рамке",
       "date": "21.12.2026, 15:57:48",
@@ -155,6 +141,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "билайн + пульт",
+      "reason": "",
+      "date": "22.12.2026, 15:46:24",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 400,
+      "partsCost": 0,
+      "id": "item-1797936396079-382",
+      "status": "archived",
+      "updatedAt": 1797942797709,
+      "archivedDate": "22.12.2026, 17:33:17"
     },
     {
       "model": "Samsung красный",
@@ -5179,5 +5180,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1797942797706
+  "updatedAt": 1797942846532
 }
