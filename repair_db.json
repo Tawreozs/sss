@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "Philips",
+      "reason": "влага, чистка",
+      "date": "23.12.2026, 15:10:57",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 500,
+      "partsCost": 0,
+      "id": "item-1798020674739-488",
+      "status": "active",
+      "updatedAt": 1798020674739
+    },
+    {
       "model": "A12 с красной крышкой",
       "reason": "нет ИЗО",
       "date": "23.12.2026, 14:53:52",
@@ -5207,5 +5221,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798020664415
+  "updatedAt": 1798020675568
 }
