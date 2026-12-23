@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Iphone 14",
-      "reason": "дисплей",
-      "date": "23.12.2026, 15:21:33",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 6800,
-      "partsCost": 3130,
-      "id": "item-1798021460730-426",
-      "status": "active",
-      "updatedAt": 1798021460730
-    },
-    {
       "model": "Китай",
       "reason": "не вкл без ЗУ",
       "date": "23.12.2026, 15:11:20",
@@ -194,6 +180,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Iphone 14",
+      "reason": "дисплей",
+      "date": "23.12.2026, 15:21:33",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 6800,
+      "partsCost": 3130,
+      "id": "item-1798021460730-426",
+      "status": "archived",
+      "updatedAt": 1798021470271,
+      "archivedDate": "23.12.2026, 15:24:30"
     },
     {
       "model": "Redmi note 15",
@@ -5248,5 +5249,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798021461524
+  "updatedAt": 1798021471098
 }
