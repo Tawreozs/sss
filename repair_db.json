@@ -119,18 +119,6 @@
       "partsCost": 890
     },
     {
-      "model": "A155",
-      "reason": "нет изо",
-      "date": "30.10.2026, 13:36:26",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "без ремонта",
-      "id": "item-1793349404338-357",
-      "status": "active",
-      "updatedAt": 1795080137479
-    },
-    {
       "model": "Honor x7a",
       "reason": "модуль",
       "date": "20.10.2026, 17:53:59",
@@ -1353,6 +1341,19 @@
       "status": "archived",
       "updatedAt": 1793604214992,
       "archivedDate": "02.11.2026, 12:23:34"
+    },
+    {
+      "model": "A155",
+      "reason": "нет изо",
+      "date": "30.10.2026, 13:36:26",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "без ремонта",
+      "id": "item-1793349404338-357",
+      "status": "archived",
+      "updatedAt": 1798023302374,
+      "archivedDate": "23.12.2026, 15:55:02"
     },
     {
       "model": "Колонка",
@@ -5249,5 +5250,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798023298838
+  "updatedAt": 1798023303206
 }
