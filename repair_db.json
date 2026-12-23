@@ -14,20 +14,6 @@
       "updatedAt": 1798020693301
     },
     {
-      "model": "Philips",
-      "reason": "влага, чистка",
-      "date": "23.12.2026, 15:10:57",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 500,
-      "partsCost": 0,
-      "id": "item-1798020674739-488",
-      "status": "active",
-      "updatedAt": 1798020674739
-    },
-    {
       "model": "A12 с красной крышкой",
       "reason": "нет ИЗО",
       "date": "23.12.2026, 14:53:52",
@@ -183,6 +169,21 @@
       "status": "archived",
       "updatedAt": 1798021470271,
       "archivedDate": "23.12.2026, 15:24:30"
+    },
+    {
+      "model": "Philips",
+      "reason": "влага, чистка",
+      "date": "23.12.2026, 15:10:57",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 500,
+      "partsCost": 0,
+      "id": "item-1798020674739-488",
+      "status": "archived",
+      "updatedAt": 1798024062975,
+      "archivedDate": "23.12.2026, 16:07:42"
     },
     {
       "model": "Redmi note 15",
@@ -5250,5 +5251,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798024060368
+  "updatedAt": 1798024063610
 }
