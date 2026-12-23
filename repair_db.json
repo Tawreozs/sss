@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Китай",
-      "reason": "не вкл без ЗУ",
-      "date": "23.12.2026, 15:11:20",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "поставил бу акб",
-      "price": 1500,
-      "partsCost": 0,
-      "id": "item-1798020693301-422",
-      "status": "active",
-      "updatedAt": 1798028219786
-    },
-    {
       "model": "A12 с красной крышкой",
       "reason": "нет ИЗО",
       "date": "23.12.2026, 14:53:52",
@@ -170,6 +156,21 @@
       "status": "archived",
       "updatedAt": 1798021470271,
       "archivedDate": "23.12.2026, 15:24:30"
+    },
+    {
+      "model": "Китай",
+      "reason": "не вкл без ЗУ",
+      "date": "23.12.2026, 15:11:20",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "поставил бу акб",
+      "price": 1500,
+      "partsCost": 0,
+      "id": "item-1798020693301-422",
+      "status": "archived",
+      "updatedAt": 1798029762066,
+      "archivedDate": "23.12.2026, 17:42:42"
     },
     {
       "model": "Philips",
@@ -5252,5 +5253,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798029760509
+  "updatedAt": 1798029763514
 }
