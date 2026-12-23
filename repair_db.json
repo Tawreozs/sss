@@ -13,20 +13,6 @@
       "updatedAt": 1798019660879
     },
     {
-      "model": "Redmi note 15",
-      "reason": "FRP",
-      "date": "23.12.2026, 14:31:47",
-      "contact": "89226207783",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 1700,
-      "partsCost": 200,
-      "id": "item-1798018328531-625",
-      "status": "active",
-      "updatedAt": 1798019703641
-    },
-    {
       "model": "Realme С30",
       "reason": "модуль в рамке",
       "date": "21.12.2026, 15:57:48",
@@ -167,6 +153,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Redmi note 15",
+      "reason": "FRP",
+      "date": "23.12.2026, 14:31:47",
+      "contact": "89226207783",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1700,
+      "partsCost": 200,
+      "id": "item-1798018328531-625",
+      "status": "archived",
+      "updatedAt": 1798019705338,
+      "archivedDate": "23.12.2026, 14:55:05"
     },
     {
       "model": "билайн + пульт",
@@ -5206,5 +5207,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798019705840
+  "updatedAt": 1798019714180
 }
