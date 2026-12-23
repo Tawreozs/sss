@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "model": "A12 с красной крышкой",
+      "reason": "нет ИЗО",
+      "date": "23.12.2026, 14:53:52",
+      "contact": "89510302482",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "id": "item-1798019660879-981",
+      "status": "active",
+      "updatedAt": 1798019660879
+    },
+    {
       "model": "Redmi note 15",
       "reason": "FRP",
       "date": "23.12.2026, 14:31:47",
@@ -5192,5 +5204,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798019632126
+  "updatedAt": 1798019662486
 }
