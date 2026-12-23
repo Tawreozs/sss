@@ -20,9 +20,11 @@
       "contact2": "",
       "name": "",
       "comment": "",
+      "price": 1700,
+      "partsCost": 200,
       "id": "item-1798018328531-625",
       "status": "active",
-      "updatedAt": 1798019347540
+      "updatedAt": 1798019703641
     },
     {
       "model": "Realme С30",
@@ -5204,5 +5206,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798019662486
+  "updatedAt": 1798019705840
 }
