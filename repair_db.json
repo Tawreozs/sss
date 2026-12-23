@@ -7,11 +7,12 @@
       "contact": "",
       "contact2": "",
       "name": "",
-      "comment": "",
-      "price": 1000,
+      "comment": "поставил бу акб",
+      "price": 1500,
+      "partsCost": 0,
       "id": "item-1798020693301-422",
       "status": "active",
-      "updatedAt": 1798020693301
+      "updatedAt": 1798028219786
     },
     {
       "model": "A12 с красной крышкой",
@@ -5251,5 +5252,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798028202745
+  "updatedAt": 1798028220821
 }
