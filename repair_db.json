@@ -4,14 +4,13 @@
       "model": "Redmi note 15",
       "reason": "FRP",
       "date": "23.12.2026, 14:31:47",
-      "contact": "",
+      "contact": "89226207783",
       "contact2": "",
       "name": "",
       "comment": "",
-      "price": 89226207783,
       "id": "item-1798018328531-625",
       "status": "active",
-      "updatedAt": 1798018328531
+      "updatedAt": 1798019347540
     },
     {
       "model": "Realme С30",
@@ -5193,5 +5192,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798019338654
+  "updatedAt": 1798019349174
 }
