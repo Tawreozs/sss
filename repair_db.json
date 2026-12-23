@@ -201,18 +201,18 @@
       "archivedDate": "23.12.2026, 14:55:05"
     },
     {
-      "model": "билайн + пульт",
+      "model": "билайн + пульт + чистка",
       "reason": "",
       "date": "22.12.2026, 15:46:24",
       "contact": "",
       "contact2": "",
       "name": "",
       "comment": "",
-      "price": 400,
+      "price": 700,
       "partsCost": 0,
       "id": "item-1797936396079-382",
       "status": "archived",
-      "updatedAt": 1797942797709,
+      "updatedAt": 1798026059102,
       "archivedDate": "22.12.2026, 17:33:17"
     },
     {
@@ -5251,5 +5251,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798026048069
+  "updatedAt": 1798026061157
 }
