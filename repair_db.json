@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "стекло камеры",
-      "reason": "",
-      "date": "24.12.2026, 19:10:40",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 500,
-      "partsCost": 0,
-      "id": "item-1798121450547-938",
-      "status": "active",
-      "updatedAt": 1798121450547
-    },
-    {
       "model": "Y91",
       "reason": "динамик хрипит",
       "date": "24.12.2026, 17:33:25",
@@ -156,6 +142,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "стекло камеры",
+      "reason": "",
+      "date": "24.12.2026, 19:10:40",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 500,
+      "partsCost": 0,
+      "id": "item-1798121450547-938",
+      "status": "archived",
+      "updatedAt": 1798121452663,
+      "archivedDate": "24.12.2026, 19:10:52"
     },
     {
       "model": "Redmi",
@@ -5298,5 +5299,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798121452127
+  "updatedAt": 1798121502003
 }
