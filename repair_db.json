@@ -20,10 +20,12 @@
       "contact": "89033987306",
       "contact2": "",
       "name": "",
-      "comment": "",
+      "comment": "переборка",
       "id": "item-1798099513101-559",
       "status": "active",
-      "updatedAt": 1798099513101
+      "updatedAt": 1798121374575,
+      "price": 1500,
+      "partsCost": 0
     },
     {
       "model": "A12 с красной крышкой",
@@ -5281,5 +5283,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798121360933
+  "updatedAt": 1798121376156
 }
