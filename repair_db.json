@@ -39,18 +39,6 @@
       "partsCost": 1160
     },
     {
-      "model": "MSI Katana",
-      "reason": "по питанию",
-      "date": "21.12.2026, 14:29:11",
-      "contact": "89010976063",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "id": "item-1797845386405-483",
-      "status": "active",
-      "updatedAt": 1797845386405
-    },
-    {
       "model": "Redmi a3 pro",
       "reason": "не вкл",
       "date": "17.12.2026, 16:10:17",
@@ -258,6 +246,21 @@
       "status": "archived",
       "updatedAt": 1797853724597,
       "archivedDate": "21.12.2026, 16:48:44"
+    },
+    {
+      "model": "MSI Katana",
+      "reason": "по питанию",
+      "date": "21.12.2026, 14:29:11",
+      "contact": "89010976063",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "id": "item-1797845386405-483",
+      "status": "archived",
+      "updatedAt": 1798099633925,
+      "price": 14500,
+      "partsCost": 10500,
+      "archivedDate": "24.12.2026, 13:07:13"
     },
     {
       "model": "текно",
@@ -5265,5 +5268,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798099631476
+  "updatedAt": 1798099642359
 }
