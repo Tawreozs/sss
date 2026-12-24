@@ -14,20 +14,6 @@
       "updatedAt": 1798115653936
     },
     {
-      "model": "Redmi",
-      "reason": "не вкл, удар",
-      "date": "24.12.2026, 13:04:32",
-      "contact": "89033987306",
-      "contact2": "",
-      "name": "",
-      "comment": "переборка",
-      "id": "item-1798099513101-559",
-      "status": "active",
-      "updatedAt": 1798121374575,
-      "price": 1500,
-      "partsCost": 0
-    },
-    {
       "model": "A12 с красной крышкой",
       "reason": "нет ИЗО",
       "date": "23.12.2026, 14:53:52",
@@ -156,6 +142,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Redmi",
+      "reason": "не вкл, удар",
+      "date": "24.12.2026, 13:04:32",
+      "contact": "89033987306",
+      "contact2": "",
+      "name": "",
+      "comment": "переборка",
+      "id": "item-1798099513101-559",
+      "status": "archived",
+      "updatedAt": 1798121376354,
+      "price": 1500,
+      "partsCost": 0,
+      "archivedDate": "24.12.2026, 19:09:36"
     },
     {
       "model": "Iphone 14",
@@ -5283,5 +5284,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798121376156
+  "updatedAt": 1798121425801
 }
