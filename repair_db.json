@@ -248,18 +248,18 @@
       "archivedDate": "23.12.2026, 14:55:05"
     },
     {
-      "model": "билайн + пульт + чистка",
+      "model": "билайн + пульт + чистка + рустор",
       "reason": "",
       "date": "22.12.2026, 15:46:24",
       "contact": "",
       "contact2": "",
       "name": "",
       "comment": "",
-      "price": 700,
+      "price": 1200,
       "partsCost": 0,
       "id": "item-1797936396079-382",
       "status": "archived",
-      "updatedAt": 1798026059102,
+      "updatedAt": 1798187497886,
       "archivedDate": "22.12.2026, 17:33:17"
     },
     {
@@ -5313,5 +5313,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798187480890
+  "updatedAt": 1798187499684
 }
