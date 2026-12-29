@@ -146,6 +146,21 @@
       "updatedAt": 1779784904971
     },
     {
+      "model": "телефон",
+      "reason": "вода",
+      "date": "29.12.2026, 18:28:53",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1000,
+      "partsCost": 0,
+      "id": "item-1798550949420-595",
+      "status": "archived",
+      "updatedAt": 1798550951125,
+      "archivedDate": "29.12.2026, 18:29:11"
+    },
+    {
       "model": "стекло камеры",
       "reason": "",
       "date": "24.12.2026, 19:10:40",
@@ -5329,5 +5344,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798550948244
+  "updatedAt": 1798550954228
 }
