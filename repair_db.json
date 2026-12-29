@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "model": "Nova 11i",
+      "reason": "дисплей в рамке",
+      "date": "29.12.2026, 16:12:53",
+      "contact": "89878646559",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 4000,
+      "id": "item-1798542808366-737",
+      "status": "active",
+      "updatedAt": 1798542808366
+    },
+    {
       "model": "Iphone 13",
       "reason": "Дисплей",
       "date": "25.12.2026, 01:44:17",
@@ -5313,5 +5326,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798542773061
+  "updatedAt": 1798542810556
 }
