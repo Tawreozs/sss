@@ -48,10 +48,10 @@
       "contact": "89228295201",
       "contact2": "",
       "name": "",
-      "comment": "",
+      "comment": "без ремонта",
       "id": "item-1797505838739-529",
       "status": "active",
-      "updatedAt": 1797505838739
+      "updatedAt": 1798550990258
     },
     {
       "model": "ZTE",
@@ -5344,5 +5344,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798550954228
+  "updatedAt": 1798550992529
 }
