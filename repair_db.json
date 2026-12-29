@@ -28,30 +28,16 @@
       "updatedAt": 1798145131028
     },
     {
-      "model": "Y91",
-      "reason": "динамик хрипит",
-      "date": "24.12.2026, 17:33:25",
-      "contact": "89228293239",
-      "contact2": "",
-      "name": "",
-      "comment": "500 предоплата",
-      "price": 1500,
-      "id": "item-1798115653936-241",
-      "status": "active",
-      "updatedAt": 1798550826571,
-      "partsCost": 204
-    },
-    {
       "model": "A12 с красной крышкой",
       "reason": "нет ИЗО",
       "date": "23.12.2026, 14:53:52",
       "contact": "89510302482",
       "contact2": "",
       "name": "",
-      "comment": "",
+      "comment": "без ремонта",
       "id": "item-1798019660879-981",
       "status": "active",
-      "updatedAt": 1798019660879
+      "updatedAt": 1798550853480
     },
     {
       "model": "Realme С30",
@@ -185,6 +171,21 @@
       "status": "archived",
       "updatedAt": 1798121452663,
       "archivedDate": "24.12.2026, 19:10:52"
+    },
+    {
+      "model": "Y91",
+      "reason": "динамик хрипит",
+      "date": "24.12.2026, 17:33:25",
+      "contact": "89228293239",
+      "contact2": "",
+      "name": "",
+      "comment": "500 предоплата",
+      "price": 1500,
+      "id": "item-1798115653936-241",
+      "status": "archived",
+      "updatedAt": 1798550828385,
+      "partsCost": 204,
+      "archivedDate": "29.12.2026, 18:27:08"
     },
     {
       "model": "Redmi",
@@ -5327,5 +5328,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798550828383
+  "updatedAt": 1798550855179
 }
