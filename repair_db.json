@@ -28,18 +28,6 @@
       "updatedAt": 1798145131028
     },
     {
-      "model": "A12 с красной крышкой",
-      "reason": "нет ИЗО",
-      "date": "23.12.2026, 14:53:52",
-      "contact": "89510302482",
-      "contact2": "",
-      "name": "",
-      "comment": "без ремонта",
-      "id": "item-1798019660879-981",
-      "status": "active",
-      "updatedAt": 1798550853480
-    },
-    {
       "model": "Realme С30",
       "reason": "модуль в рамке",
       "date": "21.12.2026, 15:57:48",
@@ -246,6 +234,19 @@
       "status": "archived",
       "updatedAt": 1798024062975,
       "archivedDate": "23.12.2026, 16:07:42"
+    },
+    {
+      "model": "A12 с красной крышкой",
+      "reason": "нет ИЗО",
+      "date": "23.12.2026, 14:53:52",
+      "contact": "89510302482",
+      "contact2": "",
+      "name": "",
+      "comment": "без ремонта",
+      "id": "item-1798019660879-981",
+      "status": "archived",
+      "updatedAt": 1798550854559,
+      "archivedDate": "29.12.2026, 18:27:34"
     },
     {
       "model": "Redmi note 15",
@@ -5328,5 +5329,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798550855179
+  "updatedAt": 1798550900454
 }
