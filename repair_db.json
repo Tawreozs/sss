@@ -38,7 +38,8 @@
       "price": 1500,
       "id": "item-1798115653936-241",
       "status": "active",
-      "updatedAt": 1798115653936
+      "updatedAt": 1798550826571,
+      "partsCost": 204
     },
     {
       "model": "A12 с красной крышкой",
@@ -5326,5 +5327,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798550820024
+  "updatedAt": 1798550828383
 }
