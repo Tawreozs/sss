@@ -67,20 +67,6 @@
       "updatedAt": 1798550998665
     },
     {
-      "model": "A24",
-      "reason": "вода",
-      "date": "10.12.2026, 18:51:51",
-      "contact": "89677768290",
-      "contact2": "",
-      "name": "",
-      "comment": "1801H",
-      "id": "item-1796910733314-380",
-      "status": "active",
-      "updatedAt": 1796994467195,
-      "price": 1000,
-      "partsCost": 0
-    },
-    {
       "model": "A12",
       "reason": "нет изо",
       "date": "01.12.2026, 15:02:18",
@@ -487,6 +473,21 @@
       "status": "archived",
       "updatedAt": 1796976610735,
       "archivedDate": "11.12.2026, 13:10:10"
+    },
+    {
+      "model": "A24",
+      "reason": "вода",
+      "date": "10.12.2026, 18:51:51",
+      "contact": "89677768290",
+      "contact2": "",
+      "name": "",
+      "comment": "1801H",
+      "id": "item-1796910733314-380",
+      "status": "archived",
+      "updatedAt": 1798551017192,
+      "price": 1000,
+      "partsCost": 0,
+      "archivedDate": "29.12.2026, 18:30:17"
     },
     {
       "model": "айфон",
@@ -5344,5 +5345,5 @@
     "item-1797581048958-724"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798551000478
+  "updatedAt": 1798551018896
 }
