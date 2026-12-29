@@ -28,20 +28,6 @@
       "updatedAt": 1798145131028
     },
     {
-      "model": "Realme С30",
-      "reason": "модуль в рамке",
-      "date": "21.12.2026, 15:57:48",
-      "contact": "89058485738",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 3000,
-      "id": "item-1797850694063-229",
-      "status": "active",
-      "updatedAt": 1797935424026,
-      "partsCost": 1160
-    },
-    {
       "model": "Redmi a3 pro",
       "reason": "не вкл",
       "date": "17.12.2026, 16:10:17",
@@ -293,6 +279,21 @@
       "status": "archived",
       "updatedAt": 1797853724597,
       "archivedDate": "21.12.2026, 16:48:44"
+    },
+    {
+      "model": "Realme С30",
+      "reason": "модуль в рамке",
+      "date": "21.12.2026, 15:57:48",
+      "contact": "89058485738",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 3000,
+      "id": "item-1797850694063-229",
+      "status": "archived",
+      "updatedAt": 1798551966035,
+      "partsCost": 1160,
+      "archivedDate": "29.12.2026, 18:46:06"
     },
     {
       "model": "MSI Katana",
@@ -5331,5 +5332,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1797941206221,
-  "updatedAt": 1798551961407
+  "updatedAt": 1798551967624
 }
