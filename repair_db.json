@@ -8,9 +8,11 @@
       "contact2": "",
       "name": "",
       "comment": "",
+      "price": 2000,
+      "partsCost": 50,
       "id": "item-1798621563407-606",
       "status": "active",
-      "updatedAt": 1798621563407
+      "updatedAt": 1798633215487
     },
     {
       "model": "Nova 11i",
@@ -5359,5 +5361,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798613821594,
-  "updatedAt": 1798633202522
+  "updatedAt": 1798633218110
 }
