@@ -11,7 +11,8 @@
       "price": 4000,
       "id": "item-1798542808366-737",
       "status": "active",
-      "updatedAt": 1798542808366
+      "updatedAt": 1798633381455,
+      "partsCost": 1770
     },
     {
       "model": "Iphone 13",
@@ -5362,5 +5363,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798613821594,
-  "updatedAt": 1798633370394
+  "updatedAt": 1798633383053
 }
