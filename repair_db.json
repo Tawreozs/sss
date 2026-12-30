@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "радар",
-      "reason": "",
-      "date": "30.12.2026, 14:05:45",
-      "contact": "89501898345",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 2000,
-      "partsCost": 50,
-      "id": "item-1798621563407-606",
-      "status": "active",
-      "updatedAt": 1798633215487
-    },
-    {
       "model": "Nova 11i",
       "reason": "дисплей в рамке",
       "date": "29.12.2026, 16:12:53",
@@ -145,6 +131,21 @@
       "status": "archived",
       "updatedAt": 1798631347041,
       "archivedDate": "30.12.2026, 16:49:07"
+    },
+    {
+      "model": "радар",
+      "reason": "",
+      "date": "30.12.2026, 14:05:45",
+      "contact": "89501898345",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 2000,
+      "partsCost": 50,
+      "id": "item-1798621563407-606",
+      "status": "archived",
+      "updatedAt": 1798633216497,
+      "archivedDate": "30.12.2026, 17:20:16"
     },
     {
       "model": "стекло камеры",
@@ -5361,5 +5362,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798613821594,
-  "updatedAt": 1798633218110
+  "updatedAt": 1798633222783
 }
