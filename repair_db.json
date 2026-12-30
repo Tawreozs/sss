@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Nova 11i",
-      "reason": "дисплей в рамке",
-      "date": "29.12.2026, 16:12:53",
-      "contact": "89878646559",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 4000,
-      "id": "item-1798542808366-737",
-      "status": "active",
-      "updatedAt": 1798633381455,
-      "partsCost": 1770
-    },
-    {
       "model": "Iphone 13",
       "reason": "Дисплей",
       "date": "25.12.2026, 01:44:17",
@@ -147,6 +133,21 @@
       "status": "archived",
       "updatedAt": 1798633216497,
       "archivedDate": "30.12.2026, 17:20:16"
+    },
+    {
+      "model": "Nova 11i",
+      "reason": "дисплей в рамке",
+      "date": "29.12.2026, 16:12:53",
+      "contact": "89878646559",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 4000,
+      "id": "item-1798542808366-737",
+      "status": "archived",
+      "updatedAt": 1798633382948,
+      "partsCost": 1770,
+      "archivedDate": "30.12.2026, 17:23:02"
     },
     {
       "model": "стекло камеры",
@@ -5363,5 +5364,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798613821594,
-  "updatedAt": 1798633383053
+  "updatedAt": 1798633432112
 }
