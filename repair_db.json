@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Iphone 13",
-      "reason": "Дисплей",
-      "date": "25.12.2026, 01:44:17",
-      "contact": "",
-      "contact2": "",
-      "name": "Мария",
-      "comment": "",
-      "price": 5800,
-      "partsCost": 2750,
-      "id": "item-1798145131028-564",
-      "status": "active",
-      "updatedAt": 1798145131028
-    },
-    {
       "model": "Redmi a3 pro",
       "reason": "не вкл",
       "date": "17.12.2026, 16:10:17",
@@ -148,6 +134,21 @@
       "updatedAt": 1798633382948,
       "partsCost": 1770,
       "archivedDate": "30.12.2026, 17:23:02"
+    },
+    {
+      "model": "Iphone 13",
+      "reason": "Дисплей",
+      "date": "25.12.2026, 01:44:17",
+      "contact": "",
+      "contact2": "",
+      "name": "Мария",
+      "comment": "",
+      "price": 5800,
+      "partsCost": 2750,
+      "id": "item-1798145131028-564",
+      "status": "archived",
+      "updatedAt": 1798634209181,
+      "archivedDate": "30.12.2026, 17:36:49"
     },
     {
       "model": "стекло камеры",
@@ -5364,5 +5365,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798633555685,
-  "updatedAt": 1798634195846
+  "updatedAt": 1798634212923
 }
