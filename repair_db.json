@@ -270,11 +270,11 @@
       "contact2": "",
       "name": "",
       "comment": "",
-      "price": 1200,
+      "price": 1500,
       "partsCost": 0,
       "id": "item-1797936396079-382",
       "status": "archived",
-      "updatedAt": 1798187497886,
+      "updatedAt": 1798631366405,
       "archivedDate": "22.12.2026, 17:33:17"
     },
     {
@@ -5359,5 +5359,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798613821594,
-  "updatedAt": 1798631349025
+  "updatedAt": 1798631368175
 }
