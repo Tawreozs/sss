@@ -1,20 +1,6 @@
 {
   "items": [
     {
-      "model": "Y91",
-      "reason": "не заряд",
-      "date": "30.12.2026, 18:34:17",
-      "contact": "",
-      "contact2": "",
-      "name": "",
-      "comment": "",
-      "price": 1000,
-      "partsCost": 0,
-      "id": "item-1798637667182-1",
-      "status": "active",
-      "updatedAt": 1798637667182
-    },
-    {
       "model": "Redmi a3 pro",
       "reason": "не вкл",
       "date": "17.12.2026, 16:10:17",
@@ -103,6 +89,21 @@
       "price": 0,
       "partsCost": 0,
       "updatedAt": 1779784904971
+    },
+    {
+      "model": "Y91",
+      "reason": "не заряд",
+      "date": "30.12.2026, 18:34:17",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1000,
+      "partsCost": 0,
+      "id": "item-1798637667182-1",
+      "status": "archived",
+      "updatedAt": 1798637672265,
+      "archivedDate": "30.12.2026, 18:34:32"
     },
     {
       "model": "M31",
@@ -5379,5 +5380,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798636435499,
-  "updatedAt": 1798637668875
+  "updatedAt": 1798637673967
 }
