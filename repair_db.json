@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "model": "Y91",
+      "reason": "не заряд",
+      "date": "30.12.2026, 18:34:17",
+      "contact": "",
+      "contact2": "",
+      "name": "",
+      "comment": "",
+      "price": 1000,
+      "partsCost": 0,
+      "id": "item-1798637667182-1",
+      "status": "active",
+      "updatedAt": 1798637667182
+    },
+    {
       "model": "Redmi a3 pro",
       "reason": "не вкл",
       "date": "17.12.2026, 16:10:17",
@@ -5365,5 +5379,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798636435499,
-  "updatedAt": 1798637657049
+  "updatedAt": 1798637668875
 }
