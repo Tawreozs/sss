@@ -291,11 +291,11 @@
       "contact2": "",
       "name": "",
       "comment": "",
-      "price": 1500,
+      "price": 2000,
       "partsCost": 0,
       "id": "item-1797936396079-382",
       "status": "archived",
-      "updatedAt": 1798631366405,
+      "updatedAt": 1798706482946,
       "archivedDate": "22.12.2026, 17:33:17"
     },
     {
@@ -5380,5 +5380,5 @@
     "item-1798550949420-595"
   ],
   "partsUpdatedAt": 1798636435499,
-  "updatedAt": 1798706477974
+  "updatedAt": 1798706484579
 }
